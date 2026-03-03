@@ -1,0 +1,1 @@
+dir *.mp3 /B > lista.txt  
